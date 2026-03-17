@@ -1,0 +1,240 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    max-width: 1220px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 20px 0;
+}
+
+.logo h1 {
+    font-size: 25px;
+    font-weight: 700;
+    color: #37393F;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #37393F;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.nav-button a {
+    text-decoration: none;
+    background-color: #6c5ce7;
+    color: #ffffff;
+    padding: 21px 35px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.hero {
+    padding: 80px 80px 100px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.hero-content {
+    margin-bottom: 50px;
+}
+
+.hero-content p {
+    font-size: 22px;
+    color: #37393F;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.hero-content h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #37393F;
+}
+
+.cards {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+}
+
+.card {
+    background-color: #f5f6f8;
+    border-radius: 10px;
+    padding: 36px 30px;
+    width: 300px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.card-titles h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #37393F;
+    margin-bottom: 8px;
+}
+
+.card-titles p {
+    font-size: 14px;
+    color: #6b7280;
+    line-height: 1.6;
+}
+
+.icon-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #6c5ce7;
+}
+
+.card-icon {
+    background-color: #40DDB6;
+    padding: 16px;
+    border-radius: 50%;
+}
+
+.card-icon img {
+    width: 56px;
+    height: 56px;
+}
+
+.video {
+    background: url(./images/Mask\ group.png);
+    background-size: cover;
+    padding: 100px 80px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.video-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.video-titles p {
+    font-size: 22px;
+    color: #37393F;
+    margin-bottom: 8px;
+}
+
+.video-titles h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #37393F;
+}
+
+.video-description {
+    font-size: 18px;
+    color: #37393F;
+    max-width: 480px;
+    line-height: 1.7;
+}
+
+.video-icon img {
+    width: 64px;
+    height: 64px;
+    cursor: pointer;
+}
+
+.experts {
+    padding: 80px 80px 100px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.expert-titles {
+    margin-bottom: 50px;
+}
+
+.expert-titles p {
+    font-size: 22px;
+    color: #6b7280;
+    margin-bottom: 10px;
+}
+
+.expert-titles h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #37393F;
+}
+
+.expert-cards {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+}
+
+.expert-card1,
+.expert-card2,
+.expert-card3 {
+    width: 300px;
+    background-size: cover;
+    background-position: center;
+    min-height: 530px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.expert-card1 {
+    background-image: url(./images/image.jpg);
+}
+
+.expert-card2 {
+    background-image: url(./images/Image\ \(1\).png);
+}
+
+.expert-card3 {
+    background-image: url(./images/Image.png);
+}
+
+.expert-content {
+    background-color: #ffffff;
+    padding: 18px 22px;
+    text-align: left;
+}
+
+.expert-content h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #37393F;
+    margin-bottom: 4px;
+}
+
+.expert-content p {
+    font-size: 13px;
+    color: #6b7280;
+}
